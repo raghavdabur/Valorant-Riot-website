@@ -1,0 +1,340 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Ink Journal';
+}
+
+html,body {
+    height: 100%;
+    width: 100%;
+}
+body{
+    background-color: beige;
+}
+#main{
+    height: 100%;
+    width: 100%;
+    background-color: beige;
+    position: relative;
+    padding: 0.1px;
+}
+
+#nav{
+    height: 80px;
+    width: 100%;
+    /* background-color: red; */
+    margin-top: 40px;
+    border-top: 2px solid black;
+    border-bottom: 2px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+#nav h2{
+    /* background-color: aqua; */
+    height: 100%;
+    width: 18%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-right: 1px solid black;
+    font-size: 30px;
+    font-weight: 500;
+}
+#nav h2:nth-last-child(1){
+    width: 10%;
+}
+#nav h2:nth-last-child(2){
+    width: 30%;
+}
+#nav h1{
+    /* background-color: greenyellow; */
+    height: 100%;
+    width: 22%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: monument;
+    font-size: 50px;
+    letter-spacing: -1px;
+}
+
+#center{
+    height: 80%;
+    width: 100%;
+    /* background-color: red; */
+    padding: 2vw;
+}
+#content{
+    height: 100%;
+    width: 100%;
+    position: relative;
+    /* background-color: aqua; */
+}
+#content video{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+#overlay{
+    height: 40%;
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+    padding: 3vw;
+}
+#over1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+    margin-bottom: 10px;
+}
+#over1 h1{
+    font-size: 30px;
+}
+#over1 h2{
+    font-size: 2vw;
+    /* background-color: blue; */
+    border-radius: 50%;
+    padding: 1vw 1vw;
+    border: 1px solid white;
+}
+
+#over2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+    border-top: 1px solid white ;
+}
+#over2 h4{
+    font-size: 50px;
+}
+
+#scroll{
+    height: 40vh;
+    width: 100%;
+    /* background-color: red; */
+    white-space: nowrap;
+    overflow-x: hidden;
+    overflow-y: hidden;
+}
+
+#scroll img{
+    /* display: none; */
+    height: 80%;
+    border-radius: 50%;
+    width: 16%;
+    object-fit: cover;
+    object-position: 30% 30%;
+    margin: 4px;
+}
+#container{
+    height: 100%;
+    width: 100%;
+    /* background-color: blue; */
+    display: inline-block;
+    padding: 1.5vw;
+    animation-name: Valorant;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+
+@keyframes Valorant{
+    from{
+        transform: translateX(0);
+    }
+    to{
+        transform: translate(-100%);
+    }
+}
+
+#alphabet{
+    height: 10vh;
+    width: 100%;
+    /* background-color: red; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    border-top: 2px solid black;
+    border-bottom: 2px solid black;
+}
+#alphabet h2{
+    font-style: italic;
+    border-bottom: 2px solid black;
+    letter-spacing: 3px;
+}
+#alphabet h5{
+    /* background-color: yellow; */
+    padding: 0.8vw 0.8vw;
+    border-radius: 50%;
+    /* border: 1px solid black; */
+}
+#alphabet h5:hover{
+    border: 1px solid black;
+    background-color: greenyellow;
+    color: white;
+}
+
+#page2{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    padding: 3vw;  
+}
+#page2-part1{
+    height: 100%;
+    width: 50%;
+    background-image: url(https://preview.redd.it/5fpmzzql5ku81.jpg?width=1015&format=pjpg&auto=webp&s=b705864a4264d72d65ed1126b9dc5fa0b38f1017);
+    background-size: cover;
+    background-position: center;
+}
+#page2-part2{
+    height: 100%;
+    width: 45%;
+}
+#page2-part2 img{
+    height: 70%;
+    width: 100%;
+    object-fit: cover;
+}
+#page2-part2 h2{
+    border-bottom: 1px solid black;
+    margin-bottom: 10px;
+}
+#page2-part2 h2:hover{
+    background-color: aquamarine;
+    width: fit-content;
+    color: white;
+}
+#page2-part2 h3:hover{
+    background-color: cyan;
+    width: fit-content;
+    color: white;
+}
+
+
+#page3{
+    height: 100%;
+    width: 100%;
+    /* background-color: red; */
+    position: relative;
+    padding: 5vw 4vw;
+}
+#page3 h1{
+    text-align: center;
+    text-transform: uppercase;
+    font-family: algerian;
+    font-size: 3vw;
+    margin-bottom: 8vh;
+}
+
+.elem{
+    height: 15vh;
+    width: 100%;
+    /* background-color: yellow; */
+    border-top: 2px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 2vw;
+    position: relative;
+}
+.elem img{
+    height: 100px;
+    width: 100px;
+    position: absolute;
+    border-radius: 50%;
+    left: 15%;
+    opacity: 0;
+    transition: all ease 1s;
+    object-fit: cover;
+    object-position: top;
+}
+.elem:hover img{
+    opacity: 1;
+    left: 30%;
+}
+.elem h2{
+    /* background-color: red; */
+    width: 10%;
+}
+.elem .elempart2{
+    /* background-color: red; */
+    width: 50%;
+}
+.elempart2 h3{
+    font-size: 3vw;
+    font-weight: 500;
+}
+.elempart2 h5{
+    font-size: 2vw;
+    font-weight: 500;
+}
+.elem:nth-last-child(1){
+    border-bottom: 2px solid black;
+}
+
+#last{
+    height: 20%;
+    width: 100%;
+    padding: 30px 0;
+    /* background-color: yellow; */
+    white-space: nowrap;
+    overflow-x: hidden;
+    overflow-y: hidden;
+    border-top: 2px solid black;
+    border-bottom: 2px solid black;
+}
+#last h1{
+    display: inline-block;
+    font-size: 4vw;
+    text-transform: uppercase;
+    font-weight: 900;
+    -webkit-text-stroke: 2px black;
+    color: transparent;
+    margin-right: 16px;
+    letter-spacing: 2px;
+    animation-name: move;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+@keyframes move {
+    from{
+        transform: translateX(0);
+    }
+    to{
+        transform: translateX(calc(-100% - 20px));
+    }  
+}
+#footer{
+    height: 20%;
+    width: 100%;
+    /* background-color: red; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+#middleFooter{
+    text-align: center;
+}
+#middleFooter h2:hover{
+    color: aqua;
+}
+#middleFooter h3:hover{
+    color: aquamarine;
+}
+#leftFooter img{
+    height: 130px;
+    width: 100%;
+}
